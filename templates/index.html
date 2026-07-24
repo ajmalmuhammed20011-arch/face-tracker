@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Python Hand Tracker</title>
+
+    <style>
+        body {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            font-family: sans-serif;
+        }
+
+        .video-box {
+            margin-top: 30px;
+            border: 4px solid #00ffcc;
+            border-radius: 12px;
+            display: inline-block;
+        }
+
+        /* The image tag acts as our video player */
+        img {
+            border-radius: 8px;
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>Pure Python Hand Tracking</h2>
+    <p>Move your thumb and index finger together to trigger a pinch.</p>
+
+    <div class="video-box">
+        <img src="{{ url_for('video_feed') }}" alt="Live Video Feed">
+    </div>
+
+</body>
+</html>
